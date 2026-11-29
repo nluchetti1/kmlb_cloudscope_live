@@ -1524,6 +1524,8 @@ ISOLATED_KM2 = float(np.pi * 11.0 ** 2)      # ~380 km2, the background window's
 # ROOT_KM, or the radar cannot see under it. Cumulus bases here are ~1 km; a deck's fall
 # streaks end ~2.5-3 km up. Rooted-or-blind is the conservative side of every test that uses it.
 ROOT_KM = 2.0
+# DECK_FIX_KV01_PARENT: a core object parents an anvil only with this much echo at or above -5 C.
+PARENT_DBZ = 30.0
 
 
 def steiner_level(heights, z0_km):
@@ -1599,11 +1601,25 @@ def separation(vol, heights, vbase, z0, iso, la, lo, vtop=None):
     comp3d = np.max(np.where(vol > -900.0, vol, -99.0), axis=0)
     conv, strat = steiner_conv_strat(lvl, dlat_km, dlon_km, comp3d, rooted)
     known = lvl > -900.0
+    # CONTINUOUS echo top: the top of the unbroken echo rising from the column's base - the lowest
+    # cloud's own top. A shower under a deck has echo at 0.5-1 km, nothing, then the deck at 8-10 km:
+    # its continuous top is ~1 km, its column top 10 km. Levels the radar cannot see (no coverage)
+    # count as continuing. Used for the satellite check, which compared the deck's satellite top
+    # with the deck's echo and raised showers under it to cumulus colder than -20 C (live, 29 Nov 2026).
+    echo3 = vol >= 0.0
+    cont = echo3 | (vol <= -900.0)
+    kk = np.arange(vol.shape[0])[:, None, None]
+    b0 = np.argmax(echo3, axis=0)
+    brk = ~cont & (kk > b0)
+    first_brk = np.where(brk.any(axis=0), np.argmax(brk, axis=0), vol.shape[0])
+    seg_echo = echo3 & (kk >= b0) & (kk < first_brk)
+    t_cont = vol.shape[0] - 1 - np.argmax(seg_echo[::-1], axis=0)
+    ctop_m = np.where(echo3.any(axis=0), np.asarray(heights)[np.clip(t_cont, 0, len(heights) - 1)] * 1000.0, np.nan)
     top_m = None
     if vtop is not None:
         top_m = np.where(vtop != 255, np.asarray(heights)[np.clip(vtop.astype(int), 0, len(heights) - 1)]
                          * 1000.0, np.nan)
-    return {"conv": conv, "strat": strat & known, "known": known, "top_m": top_m,
+    return {"conv": conv, "strat": strat & known, "known": known, "top_m": top_m, "ctop_m": ctop_m,
             "clear_low": known & (lvl < 0.0),
             "below0": has & ((base_h < z0_m) | blind_below), "level_km": float(heights[k]),
             "rooted": rooted, "base_m": np.where(has & ~blind_below, base_h, np.nan)}
@@ -1835,10 +1851,20 @@ def evaluate(F, z0, la, lo, history=None, iso=None, sep=None, ltg_nm=None, sat=N
     elev = (echo & sep["clear_low"] & (any_iso | aloft | base_aloft)) if sep is not None \
         else np.zeros(comp.shape, bool)
     anvil = ((e["r20"] | aloft | elev) & ~core) & echo
+    # Only a storm parents an anvil: a core object counts here only with >= PARENT_DBZ at or
+    # above -5 C. Warm-rain showers under a deck, and stratiform columns that pass the core test,
+    # made a whole post-frontal deck attached anvil (kv01). See deck_fix.py, stage 3.
+    aloft5 = np.maximum.reduce([F["r5"], F["r10"], F["r15"], F["r20"]])
+    clab, cn = label(core, structure=np.ones((3, 3)))
+    parent = np.zeros(comp.shape, bool)
+    if cn:
+        from scipy.ndimage import maximum as _objmax
+        best = np.asarray(_objmax(aloft5, labels=clab, index=np.arange(1, cn + 1)))
+        parent = np.concatenate([[False], best >= PARENT_DBZ])[clab] & core
     lab, n = label(anvil | core, structure=np.ones((3, 3)))
     has_core = np.zeros(n + 1, bool)
     if n:
-        has_core[np.unique(lab[core])] = True
+        has_core[np.unique(lab[parent])] = True
         has_core[0] = False
     attached = anvil & has_core[lab]
     # Detached anvil is a FLOATING ice cloud. Unconnected echo that is rooted - with echo down
@@ -1856,7 +1882,7 @@ def evaluate(F, z0, la, lo, history=None, iso=None, sep=None, ltg_nm=None, sat=N
         # No history (first frame of a run or replay): detached only if the frame has a convective
         # core somewhere - an anvil needs a parent. kv01's first frame called a post-frontal deck
         # with no convection in sight detached anvil end to end.
-        detached = floating if core.any() else np.zeros(comp.shape, bool)
+        detached = floating if parent.any() else np.zeros(comp.shape, bool)
         elevated = floating & ~detached
     else:
         detached = floating & history
@@ -1926,7 +1952,10 @@ def evaluate(F, z0, la, lo, history=None, iso=None, sep=None, ltg_nm=None, sat=N
         rtop = np.select([e["r15"], e["r10"], e["r5"], e["r0"]],
                          [z_of(-20.0), z_of(-15.0), z_of(-10.0), z_of(-5.0)], z_of(0.0))
         rtop = np.where(gap, np.maximum(rtop, hmax), rtop)
-        if sep is not None and sep.get("top_m") is not None:
+        # the lowest cloud's continuous echo top, not the column's highest echo (a deck overhead)
+        if sep is not None and sep.get("ctop_m") is not None:
+            rtop = np.where(np.isfinite(sep["ctop_m"]), sep["ctop_m"], rtop)
+        elif sep is not None and sep.get("top_m") is not None:
             rtop = np.where(np.isfinite(sep["top_m"]), sep["top_m"], rtop)
         have = echo & np.isfinite(sat["bt_c"]) & np.isfinite(sat["top_m"])
         sat_ok = have & (sat["top_m"] <= rtop + SAT_CONSISTENCY_M)
