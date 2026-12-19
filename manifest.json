@@ -1,0 +1,9185 @@
+{
+ "generated": "2026-12-19T13:22:06Z",
+ "gifs": {
+  "status": "loop_status.gif",
+  "class": "loop_class.gif",
+  "overlay": "loop_overlay.gif"
+ },
+ "viewer_expected": "kmlb-v2",
+ "valid": "2026-12-19T13:18:33Z",
+ "freezing": {
+  "fetched": "2026-12-19T12:31:13.398205+00:00",
+  "valid": "2026-12-19T11:00:00Z"
+ },
+ "domain": {
+  "lat_min": 27.6,
+  "lat_max": 29.6,
+  "lon_min": -81.6,
+  "lon_max": -79.6
+ },
+ "grid": {
+  "ny": 200,
+  "nx": 200,
+  "lat_n": 29.594999999999995,
+  "lon_w": -81.595,
+  "dlat": 0.00999999999999801,
+  "dlon": 0.009999999999990905
+ },
+ "sites": {
+  "LC-39A": [
+   28.6084,
+   -80.6043
+  ],
+  "LC-39B": [
+   28.6272,
+   -80.6208
+  ],
+  "SLC-41": [
+   28.5833,
+   -80.5834
+  ],
+  "SLC-40": [
+   28.5619,
+   -80.5772
+  ],
+  "SLC-37B": [
+   28.5317,
+   -80.5657
+  ],
+  "SLC-20": [
+   28.5085,
+   -80.5546
+  ],
+  "LZ-1": [
+   28.4857,
+   -80.5444
+  ],
+  "SLC-36": [
+   28.4707,
+   -80.5379
+  ],
+  "SLC-46": [
+   28.4584,
+   -80.5271
+  ],
+  "KTTS": [
+   28.615,
+   -80.6944
+  ],
+  "KXMR": [
+   28.4675,
+   -80.5664
+  ]
+ },
+ "frames": [
+  {
+   "valid": "2026-12-19T13:18:33Z",
+   "stamp": "20261219T1318",
+   "images": {
+    "status": "frames/20261219T1318_status.png",
+    "statusline": "frames/20261219T1318_statusline.png",
+    "radar": "frames/20261219T1318_radar.png",
+    "class": "frames/20261219T1318_class.png"
+   },
+   "data": "frames/20261219T1318.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 17.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 195,
+     "field_mill": {
+      "max15": 195,
+      "max15_mill": 4,
+      "now": 175,
+      "now_mill": 4,
+      "median_now": 156,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 16.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 195,
+     "field_mill": {
+      "max15": 195,
+      "max15_mill": 4,
+      "now": 175,
+      "now_mill": 4,
+      "median_now": 147,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 16.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 147,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 15.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 156,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 13.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 140,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 12.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 140,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 140,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 147,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 20.0,
+     "nearest_echo_nm": 9.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 32,
+      "now": 162,
+      "now_mill": 32,
+      "median_now": 140,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 14.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 195,
+     "field_mill": {
+      "max15": 195,
+      "max15_mill": 4,
+      "now": 175,
+      "now_mill": 4,
+      "median_now": 147,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 11.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 175,
+      "now_mill": 26,
+      "median_now": 140,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 26956,
+    "1": 2712,
+    "2": 10332
+   },
+   "class_counts": {
+    "clear": 34234,
+    "warm": 2776,
+    "cu0": 497,
+    "cu10": 171,
+    "cu20": 98,
+    "core": 6,
+    "att": 90,
+    "det": 0,
+    "elev": 2128
+   },
+   "missing": [],
+   "skew_min": 2.1,
+   "volume": "frames/20261219T1318.vol",
+   "volume_valid": "2026-12-19T13:20:37Z",
+   "volume_note": "33 levels, 2 distinct valid times; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.61,
+   "isotherms_km": {
+    "+5": 2.7,
+    "+0": 3.61,
+    "-5": 4.36,
+    "-10": 5.1,
+    "-15": 6.79,
+    "-20": 7.5
+   },
+   "iso_source": "HRRR 11Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 13:20Z",
+     "newest_age_min": -2
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     176,
+     164,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     195,
+     175,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     139,
+     139,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     150,
+     136,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     162,
+     150,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     159,
+     147,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     174,
+     172,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     124,
+     120,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     160,
+     142,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     164,
+     161,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     178,
+     156,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     159,
+     131,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     173,
+     166,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     129,
+     122,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     173,
+     160,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     158,
+     145,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     181,
+     175,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     120,
+     116,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     141,
+     134,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     140,
+     140,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     161,
+     147,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     168,
+     162,
+     15,
+     true,
+     "13:18Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "13:18Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     140,
+     130,
+     15,
+     true,
+     "13:18Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 13:16Z, cloud-top height 13:16Z, parallax-corrected",
+   "sat_upgraded_cells": 22,
+   "anvil_wind": {
+    "u_kmh": 234.24441208461653,
+    "v_kmh": 23.260815182244816,
+    "unc_kmh": 36.66915277407064,
+    "kt": 127.1,
+    "from_deg": 264,
+    "n": 10,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 13:01Z, 10 anvil-level vectors: 127 kt from 264 deg, +/-20 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_131417_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "13:16:30Z",
+    "offset_min": -2.0,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 925261,
+     "low_rhohv": 148401,
+     "no_rhohv": 13647,
+     "speckle": 66268
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T13:14:36Z",
+   "stamp": "20261219T1314",
+   "images": {
+    "status": "frames/20261219T1314_status.png",
+    "statusline": "frames/20261219T1314_statusline.png",
+    "radar": "frames/20261219T1314_radar.png",
+    "class": "frames/20261219T1314_class.png"
+   },
+   "data": "frames/20261219T1314.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 16.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 195,
+     "field_mill": {
+      "max15": 195,
+      "max15_mill": 4,
+      "now": 195,
+      "now_mill": 4,
+      "median_now": 162,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 17.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 195,
+     "field_mill": {
+      "max15": 195,
+      "max15_mill": 4,
+      "now": 195,
+      "now_mill": 4,
+      "median_now": 158,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 15.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 169,
+      "now_mill": 20,
+      "median_now": 158,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 14.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 169,
+      "now_mill": 20,
+      "median_now": 162,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 12.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 20,
+      "median_now": 138,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 11.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 133,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 133,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 148,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 1
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 20.0,
+     "nearest_echo_nm": 9.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 32,
+      "now": 163,
+      "now_mill": 32,
+      "median_now": 133,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 18.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 195,
+     "field_mill": {
+      "max15": 195,
+      "max15_mill": 4,
+      "now": 195,
+      "now_mill": 4,
+      "median_now": 152,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 11.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 133,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 27487,
+    "1": 3082,
+    "2": 9431
+   },
+   "class_counts": {
+    "clear": 34276,
+    "warm": 3188,
+    "cu0": 526,
+    "cu10": 208,
+    "cu20": 59,
+    "core": 14,
+    "att": 147,
+    "det": 0,
+    "elev": 1582
+   },
+   "missing": [],
+   "skew_min": 0.2,
+   "volume": "frames/20261219T1314.vol",
+   "volume_valid": "2026-12-19T13:14:36Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.61,
+   "isotherms_km": {
+    "+5": 2.7,
+    "+0": 3.61,
+    "-5": 4.36,
+    "-10": 5.1,
+    "-15": 6.79,
+    "-20": 7.5
+   },
+   "iso_source": "HRRR 11Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 13:15Z",
+     "newest_age_min": -1
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     174,
+     174,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     195,
+     195,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     134,
+     134,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     150,
+     141,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     162,
+     149,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     159,
+     152,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     174,
+     159,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     124,
+     118,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     169,
+     158,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     162,
+     162,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     184,
+     167,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     159,
+     142,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     173,
+     169,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     129,
+     118,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     175,
+     162,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     158,
+     150,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     181,
+     169,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     120,
+     116,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     141,
+     121,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     136,
+     133,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     161,
+     148,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     168,
+     163,
+     15,
+     true,
+     "13:14Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "13:14Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     140,
+     138,
+     15,
+     true,
+     "13:14Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 13:11Z, cloud-top height 13:11Z, parallax-corrected",
+   "sat_upgraded_cells": 10,
+   "anvil_wind": {
+    "u_kmh": 234.24441208461653,
+    "v_kmh": 23.260815182244816,
+    "unc_kmh": 36.66915277407064,
+    "kt": 127.1,
+    "from_deg": 264,
+    "n": 10,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 13:01Z, 10 anvil-level vectors: 127 kt from 264 deg, +/-20 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_130940_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "13:11:54Z",
+    "offset_min": -2.7,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 946469,
+     "low_rhohv": 152744,
+     "no_rhohv": 13558,
+     "speckle": 64927
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T13:10:37Z",
+   "stamp": "20261219T1310",
+   "images": {
+    "status": "frames/20261219T1310_status.png",
+    "statusline": "frames/20261219T1310_statusline.png",
+    "radar": "frames/20261219T1310_radar.png",
+    "class": "frames/20261219T1310_class.png"
+   },
+   "data": "frames/20261219T1310.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 15.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 172,
+      "now_mill": 4,
+      "median_now": 155,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 16.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 172,
+      "now_mill": 4,
+      "median_now": 153,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 14.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 171,
+      "now_mill": 17,
+      "median_now": 153,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 13.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 171,
+      "now_mill": 17,
+      "median_now": 155,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 11.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 137,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 134,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 20.0,
+     "nearest_echo_nm": 9.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 134,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 25.0,
+     "nearest_echo_nm": 9.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 149,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 25.0,
+     "nearest_echo_nm": 8.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 32,
+      "now": 164,
+      "now_mill": 32,
+      "median_now": 134,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 20.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 172,
+      "now_mill": 4,
+      "median_now": 159,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 26,
+      "now": 169,
+      "now_mill": 26,
+      "median_now": 134,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 26571,
+    "1": 2904,
+    "2": 10525
+   },
+   "class_counts": {
+    "clear": 34073,
+    "warm": 3072,
+    "cu0": 652,
+    "cu10": 209,
+    "cu20": 28,
+    "core": 9,
+    "att": 137,
+    "det": 0,
+    "elev": 1820
+   },
+   "missing": [],
+   "skew_min": 2.0,
+   "volume": "frames/20261219T1310.vol",
+   "volume_valid": "2026-12-19T13:10:37Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.61,
+   "isotherms_km": {
+    "+5": 2.7,
+    "+0": 3.61,
+    "-5": 4.36,
+    "-10": 5.1,
+    "-15": 6.79,
+    "-20": 7.5
+   },
+   "iso_source": "HRRR 11Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "13:10Z",
+     "newest_age_min": 0
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     160,
+     159,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     175,
+     172,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     130,
+     130,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     150,
+     141,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     162,
+     162,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     159,
+     145,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     176,
+     159,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     124,
+     111,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     169,
+     153,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     157,
+     155,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     184,
+     171,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     159,
+     159,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     166,
+     163,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     129,
+     117,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     175,
+     166,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     158,
+     150,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     181,
+     169,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     120,
+     120,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     141,
+     134,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     133,
+     128,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     161,
+     149,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     164,
+     164,
+     15,
+     true,
+     "13:10Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "13:10Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     140,
+     137,
+     15,
+     true,
+     "13:10Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 13:06Z, cloud-top height 13:06Z, parallax-corrected",
+   "sat_upgraded_cells": 24,
+   "anvil_wind": {
+    "u_kmh": 234.24441208461653,
+    "v_kmh": 23.260815182244816,
+    "unc_kmh": 36.66915277407064,
+    "kt": 127.1,
+    "from_deg": 264,
+    "n": 10,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 13:01Z, 10 anvil-level vectors: 127 kt from 264 deg, +/-20 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_130510_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "13:07:20Z",
+    "offset_min": -3.3,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 955812,
+     "low_rhohv": 151722,
+     "no_rhohv": 13905,
+     "speckle": 66169
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T13:04:38Z",
+   "stamp": "20261219T1304",
+   "images": {
+    "status": "frames/20261219T1304_status.png",
+    "statusline": "frames/20261219T1304_statusline.png",
+    "radar": "frames/20261219T1304_radar.png",
+    "class": "frames/20261219T1304_class.png"
+   },
+   "data": "frames/20261219T1304.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 10.0,
+     "nearest_echo_nm": 7.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 176,
+      "now_mill": 17,
+      "median_now": 159,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 10.0,
+     "nearest_echo_nm": 9.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 176,
+      "now_mill": 17,
+      "median_now": 157,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 10.0,
+     "nearest_echo_nm": 6.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 176,
+      "now_mill": 17,
+      "median_now": 157,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 10.0,
+     "nearest_echo_nm": 5.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 176,
+      "now_mill": 17,
+      "median_now": 157,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 11.5,
+     "nearest_echo_nm": 4.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 27.5,
+     "nearest_echo_nm": 3.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 125,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 4
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 27.5,
+     "nearest_echo_nm": 2.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 125,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 6
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 27.5,
+     "nearest_echo_nm": 2.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 131,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 8
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 27.5,
+     "nearest_echo_nm": 2.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 152,
+     "field_mill": {
+      "max15": 152,
+      "max15_mill": 32,
+      "now": 147,
+      "now_mill": 32,
+      "median_now": 125,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 12.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 184,
+     "field_mill": {
+      "max15": 184,
+      "max15_mill": 17,
+      "now": 176,
+      "now_mill": 17,
+      "median_now": 157,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 27.5,
+     "nearest_echo_nm": 3.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 152,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 125,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 27096,
+    "1": 3070,
+    "2": 9834
+   },
+   "class_counts": {
+    "clear": 33899,
+    "warm": 2990,
+    "cu0": 390,
+    "cu10": 193,
+    "cu20": 41,
+    "core": 9,
+    "att": 84,
+    "det": 0,
+    "elev": 2394
+   },
+   "missing": [],
+   "skew_min": 0.6,
+   "volume": "frames/20261219T1304.vol",
+   "volume_valid": "2026-12-19T13:04:38Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.61,
+   "isotherms_km": {
+    "+5": 2.7,
+    "+0": 3.61,
+    "-5": 4.36,
+    "-10": 5.1,
+    "-15": 6.79,
+    "-20": 7.5
+   },
+   "iso_source": "HRRR 11Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 13:05Z",
+     "newest_age_min": -1
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     160,
+     155,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     173,
+     173,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     126,
+     126,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     150,
+     150,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     149,
+     146,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     159,
+     159,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     176,
+     169,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     122,
+     121,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     169,
+     157,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     157,
+     140,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     184,
+     176,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     158,
+     158,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     163,
+     159,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     126,
+     120,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     175,
+     173,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     147,
+     147,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     169,
+     164,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     112,
+     109,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     121,
+     121,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     130,
+     125,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     148,
+     131,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     152,
+     147,
+     15,
+     true,
+     "13:04Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "13:04Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     129,
+     129,
+     15,
+     true,
+     "13:04Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 13:01Z, cloud-top height 13:01Z, parallax-corrected",
+   "sat_upgraded_cells": 38,
+   "anvil_wind": {
+    "u_kmh": 228.14273840471216,
+    "v_kmh": 29.653989427189813,
+    "unc_kmh": 32.68870723098714,
+    "kt": 124.2,
+    "from_deg": 263,
+    "n": 11,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:46Z, 11 anvil-level vectors: 124 kt from 263 deg, +/-18 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_130040_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "13:02:50Z",
+    "offset_min": -1.8,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 971903,
+     "low_rhohv": 151918,
+     "no_rhohv": 14009,
+     "speckle": 64231
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:58:35Z",
+   "stamp": "20261219T1258",
+   "images": {
+    "status": "frames/20261219T1258_status.png",
+    "statusline": "frames/20261219T1258_statusline.png",
+    "radar": "frames/20261219T1258_radar.png",
+    "class": "frames/20261219T1258_class.png"
+   },
+   "data": "frames/20261219T1258.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 7.0,
+     "nearest_echo_nm": 9.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 172,
+     "field_mill": {
+      "max15": 172,
+      "max15_mill": 4,
+      "now": 172,
+      "now_mill": 4,
+      "median_now": 150,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 10.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 176,
+     "field_mill": {
+      "max15": 176,
+      "max15_mill": 10,
+      "now": 172,
+      "now_mill": 4,
+      "median_now": 150,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 7.0,
+     "nearest_echo_nm": 7.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 166,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 17,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 150,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 7.0,
+     "nearest_echo_nm": 6.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 166,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 17,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 150,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 4.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 166,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 26,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 125,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 5
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 3.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 166,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 26,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 7
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 3.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 166,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 26,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 8
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 2.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 166,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 26,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 140,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 10
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 2.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 148,
+     "field_mill": {
+      "max15": 148,
+      "max15_mill": 31,
+      "now": 140,
+      "now_mill": 31,
+      "median_now": 119,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 13.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 176,
+     "field_mill": {
+      "max15": 176,
+      "max15_mill": 10,
+      "now": 172,
+      "now_mill": 4,
+      "median_now": 149,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 6
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 4.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 148,
+     "field_mill": {
+      "max15": 166,
+      "max15_mill": 26,
+      "now": 163,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 27072,
+    "1": 4048,
+    "2": 8880
+   },
+   "class_counts": {
+    "clear": 33213,
+    "warm": 3352,
+    "cu0": 279,
+    "cu10": 133,
+    "cu20": 12,
+    "core": 1,
+    "att": 0,
+    "det": 7,
+    "elev": 3003
+   },
+   "missing": [],
+   "skew_min": 0.4,
+   "volume": "frames/20261219T1258.vol",
+   "volume_valid": "2026-12-19T13:00:41Z",
+   "volume_note": "33 levels, 2 distinct valid times; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.61,
+   "isotherms_km": {
+    "+5": 2.7,
+    "+0": 3.61,
+    "-5": 4.36,
+    "-10": 5.1,
+    "-15": 6.79,
+    "-20": 7.5
+   },
+   "iso_source": "HRRR 11Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 13:00Z",
+     "newest_age_min": -2
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     154,
+     152,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     172,
+     172,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     123,
+     123,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     133,
+     133,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     140,
+     129,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     154,
+     149,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     176,
+     170,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     116,
+     116,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     150,
+     150,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     156,
+     150,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     166,
+     162,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     146,
+     145,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     160,
+     156,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     126,
+     118,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     168,
+     163,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     144,
+     136,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     166,
+     163,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     107,
+     100,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     123,
+     104,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     119,
+     119,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     148,
+     140,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     147,
+     140,
+     15,
+     true,
+     "12:58Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:58Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     130,
+     125,
+     15,
+     true,
+     "12:58Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:56Z, cloud-top height 12:56Z, parallax-corrected",
+   "sat_upgraded_cells": 3,
+   "anvil_wind": {
+    "u_kmh": 228.14273840471216,
+    "v_kmh": 29.653989427189813,
+    "unc_kmh": 32.68870723098714,
+    "kt": 124.2,
+    "from_deg": 263,
+    "n": 11,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:46Z, 11 anvil-level vectors: 124 kt from 263 deg, +/-18 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_125603_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "12:58:16Z",
+    "offset_min": -0.3,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 992545,
+     "low_rhohv": 156792,
+     "no_rhohv": 13854,
+     "speckle": 64566
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:54:34Z",
+   "stamp": "20261219T1254",
+   "images": {
+    "status": "frames/20261219T1254_status.png",
+    "statusline": "frames/20261219T1254_statusline.png",
+    "radar": "frames/20261219T1254_radar.png",
+    "class": "frames/20261219T1254_class.png"
+   },
+   "data": "frames/20261219T1254.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 11.0,
+     "nearest_echo_nm": 9.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 165,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 4,
+      "now": 162,
+      "now_mill": 4,
+      "median_now": 149,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 10.5,
+     "nearest_echo_nm": 9.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 10,
+      "now": 168,
+      "now_mill": 10,
+      "median_now": 144,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 11.0,
+     "nearest_echo_nm": 7.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 165,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 161,
+      "now_mill": 17,
+      "median_now": 144,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 11.0,
+     "nearest_echo_nm": 6.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 158,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 161,
+      "now_mill": 17,
+      "median_now": 144,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 25.0,
+     "nearest_echo_nm": 4.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 158,
+     "field_mill": {
+      "max15": 158,
+      "max15_mill": 26,
+      "now": 156,
+      "now_mill": 20,
+      "median_now": 126,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 6
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 25.0,
+     "nearest_echo_nm": 2.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 158,
+     "field_mill": {
+      "max15": 158,
+      "max15_mill": 26,
+      "now": 153,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 7
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 25.0,
+     "nearest_echo_nm": 1.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 158,
+     "field_mill": {
+      "max15": 158,
+      "max15_mill": 26,
+      "now": 153,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 8
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 26.0,
+     "nearest_echo_nm": 0.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 158,
+     "field_mill": {
+      "max15": 158,
+      "max15_mill": 26,
+      "now": 153,
+      "now_mill": 26,
+      "median_now": 134,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 11
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.0,
+     "nearest_echo_nm": 1.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 147,
+     "field_mill": {
+      "max15": 147,
+      "max15_mill": 32,
+      "now": 146,
+      "now_mill": 32,
+      "median_now": 109,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": null,
+     "nearest_echo_nm": 11.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 10,
+      "now": 168,
+      "now_mill": 10,
+      "median_now": 141,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 7
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.0,
+     "nearest_echo_nm": 1.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 147,
+     "field_mill": {
+      "max15": 158,
+      "max15_mill": 26,
+      "now": 153,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 26961,
+    "1": 3566,
+    "2": 9473
+   },
+   "class_counts": {
+    "clear": 32772,
+    "warm": 3479,
+    "cu0": 287,
+    "cu10": 81,
+    "cu20": 23,
+    "core": 6,
+    "att": 79,
+    "det": 0,
+    "elev": 3273
+   },
+   "missing": [],
+   "skew_min": 0.4,
+   "volume": "frames/20261219T1254.vol",
+   "volume_valid": "2026-12-19T12:54:34Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.55,
+   "isotherms_km": {
+    "+5": 2.5,
+    "+0": 3.55,
+    "-5": 4.33,
+    "-10": 5.15,
+    "-15": 6.63,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 12:55Z",
+     "newest_age_min": -1
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     141,
+     141,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     165,
+     162,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     121,
+     121,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     124,
+     117,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     137,
+     137,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     154,
+     149,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     168,
+     168,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     115,
+     115,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     150,
+     135,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     144,
+     144,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     165,
+     161,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     146,
+     146,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     157,
+     156,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     126,
+     126,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     162,
+     156,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     136,
+     136,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     158,
+     153,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     107,
+     97,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     127,
+     103,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     116,
+     109,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     142,
+     134,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     147,
+     146,
+     15,
+     true,
+     "12:54Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:54Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     130,
+     113,
+     15,
+     true,
+     "12:54Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:51Z, cloud-top height 12:51Z, parallax-corrected",
+   "sat_upgraded_cells": 16,
+   "anvil_wind": {
+    "u_kmh": 228.14273840471216,
+    "v_kmh": 29.653989427189813,
+    "unc_kmh": 32.68870723098714,
+    "kt": 124.2,
+    "from_deg": 263,
+    "n": 11,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:46Z, 11 anvil-level vectors: 124 kt from 263 deg, +/-18 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_125127_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "12:53:40Z",
+    "offset_min": -0.9,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1015212,
+     "low_rhohv": 158920,
+     "no_rhohv": 13556,
+     "speckle": 63120
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:48:34Z",
+   "stamp": "20261219T1248",
+   "images": {
+    "status": "frames/20261219T1248_status.png",
+    "statusline": "frames/20261219T1248_statusline.png",
+    "radar": "frames/20261219T1248_radar.png",
+    "class": "frames/20261219T1248_class.png"
+   },
+   "data": "frames/20261219T1248.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 4.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 165,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 159,
+      "now_mill": 4,
+      "median_now": 144,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 1
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 4.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 165,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 159,
+      "now_mill": 4,
+      "median_now": 137,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 4.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 165,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 137,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 5.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 144,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 6
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 26.5,
+     "nearest_echo_nm": 4.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 120,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 10
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 26.5,
+     "nearest_echo_nm": 2.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 10
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 26.5,
+     "nearest_echo_nm": 1.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 12
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 28.0,
+     "nearest_echo_nm": 1.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 139,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 1
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 16
+      }
+     ],
+     "class_10nm": "Layered cloud, not convective",
+     "max_dbz_10nm": 32.0,
+     "nearest_echo_nm": 1.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 155,
+      "max15_mill": 31,
+      "now": 140,
+      "now_mill": 32,
+      "median_now": 119,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 7.5,
+     "nearest_echo_nm": 8.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 165,
+     "field_mill": {
+      "max15": 165,
+      "max15_mill": 17,
+      "now": 159,
+      "now_mill": 4,
+      "median_now": 127,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "Shallow shower, below freezing",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 9
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.0,
+     "nearest_echo_nm": 0.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 28255,
+    "1": 3447,
+    "2": 8298
+   },
+   "class_counts": {
+    "clear": 32882,
+    "warm": 3638,
+    "cu0": 546,
+    "cu10": 37,
+    "cu20": 49,
+    "core": 12,
+    "att": 0,
+    "det": 9,
+    "elev": 2827
+   },
+   "missing": [],
+   "skew_min": 2.1,
+   "volume": "frames/20261219T1248.vol",
+   "volume_valid": "2026-12-19T12:50:40Z",
+   "volume_note": "33 levels, 2 distinct valid times; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.55,
+   "isotherms_km": {
+    "+5": 2.5,
+    "+0": 3.55,
+    "-5": 4.33,
+    "-10": 5.15,
+    "-15": 6.63,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 12:50Z",
+     "newest_age_min": -2
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     133,
+     126,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     159,
+     159,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     113,
+     113,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     124,
+     120,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     127,
+     127,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     133,
+     126,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     146,
+     143,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     113,
+     102,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     152,
+     137,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     144,
+     144,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     165,
+     150,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     140,
+     136,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     157,
+     157,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     113,
+     108,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     162,
+     162,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     136,
+     135,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     160,
+     158,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     101,
+     93,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     137,
+     119,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     117,
+     113,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     155,
+     139,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     140,
+     140,
+     15,
+     true,
+     "12:48Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:48Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     130,
+     120,
+     15,
+     true,
+     "12:48Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:46Z, cloud-top height 12:46Z, parallax-corrected",
+   "sat_upgraded_cells": 16,
+   "anvil_wind": {
+    "u_kmh": 185.73630368462912,
+    "v_kmh": 31.020005750129705,
+    "unc_kmh": 23.802849197833552,
+    "kt": 101.7,
+    "from_deg": 261,
+    "n": 15,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:31Z, 15 anvil-level vectors: 102 kt from 261 deg, +/-13 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_124657_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "12:49:07Z",
+    "offset_min": 0.6,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1038070,
+     "low_rhohv": 156214,
+     "no_rhohv": 14099,
+     "speckle": 61930
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:44:37Z",
+   "stamp": "20261219T1244",
+   "images": {
+    "status": "frames/20261219T1244_status.png",
+    "statusline": "frames/20261219T1244_statusline.png",
+    "radar": "frames/20261219T1244_radar.png",
+    "class": "frames/20261219T1244_class.png"
+   },
+   "data": "frames/20261219T1244.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 1,
+     "red": [],
+     "yellow": [
+      "cumulus_10nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 16.0,
+     "nearest_echo_nm": 1.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 17,
+      "now": 160,
+      "now_mill": 17,
+      "median_now": 138,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 12.0,
+     "nearest_echo_nm": 1.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 17,
+      "now": 160,
+      "now_mill": 17,
+      "median_now": 138,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 1,
+     "red": [],
+     "yellow": [
+      "cumulus_10nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 16.0,
+     "nearest_echo_nm": 2.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 17,
+      "now": 160,
+      "now_mill": 17,
+      "median_now": 135,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 5
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 24.0,
+     "nearest_echo_nm": 3.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 17,
+      "now": 160,
+      "now_mill": 17,
+      "median_now": 138,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 9
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 30.0,
+     "nearest_echo_nm": 4.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 154,
+      "now_mill": 20,
+      "median_now": 130,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 13
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 30.0,
+     "nearest_echo_nm": 3.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 138,
+      "now_mill": 16,
+      "median_now": 119,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 15
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 30.0,
+     "nearest_echo_nm": 2.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 135,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 16
+      }
+     ],
+     "class_10nm": "Layered cloud, not convective",
+     "max_dbz_10nm": 33.0,
+     "nearest_echo_nm": 2.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 160,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 135,
+      "now_mill": 26,
+      "median_now": 123,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 3
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 18
+      }
+     ],
+     "class_10nm": "Layered cloud, not convective",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 2.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 155,
+      "max15_mill": 31,
+      "now": 130,
+      "now_mill": 31,
+      "median_now": 119,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 12.0,
+     "nearest_echo_nm": 5.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 17,
+      "now": 160,
+      "now_mill": 17,
+      "median_now": 127,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 11
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 30.0,
+     "nearest_echo_nm": 1.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 160,
+      "max15_mill": 26,
+      "now": 135,
+      "now_mill": 26,
+      "median_now": 119,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 22682,
+    "1": 3182,
+    "2": 14136
+   },
+   "class_counts": {
+    "clear": 32965,
+    "warm": 4329,
+    "cu0": 482,
+    "cu10": 30,
+    "cu20": 13,
+    "core": 19,
+    "att": 18,
+    "det": 0,
+    "elev": 2144
+   },
+   "missing": [],
+   "skew_min": 2.4,
+   "volume": "frames/20261219T1244.vol",
+   "volume_valid": "2026-12-19T12:44:37Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.55,
+   "isotherms_km": {
+    "+5": 2.5,
+    "+0": 3.55,
+    "-5": 4.33,
+    "-10": 5.15,
+    "-15": 6.63,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "12:44Z",
+     "newest_age_min": 0
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     133,
+     113,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     144,
+     143,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     111,
+     103,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     119,
+     119,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     122,
+     116,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     133,
+     127,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     146,
+     146,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     113,
+     102,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     152,
+     142,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     150,
+     138,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     164,
+     160,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     140,
+     135,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     154,
+     154,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     123,
+     100,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     152,
+     148,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     131,
+     122,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     160,
+     135,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     109,
+     90,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     137,
+     123,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     126,
+     104,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     155,
+     130,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     138,
+     119,
+     15,
+     true,
+     "12:44Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:44Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     130,
+     130,
+     15,
+     true,
+     "12:44Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:41Z, cloud-top height 12:41Z, parallax-corrected",
+   "sat_upgraded_cells": 6,
+   "anvil_wind": {
+    "u_kmh": 185.73630368462912,
+    "v_kmh": 31.020005750129705,
+    "unc_kmh": 23.802849197833552,
+    "kt": 101.7,
+    "from_deg": 261,
+    "n": 15,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:31Z, 15 anvil-level vectors: 102 kt from 261 deg, +/-13 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_123744_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "12:39:57Z",
+    "offset_min": -4.7,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1092905,
+     "low_rhohv": 161934,
+     "no_rhohv": 12110,
+     "speckle": 58873
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:38:35Z",
+   "stamp": "20261219T1238",
+   "images": {
+    "status": "frames/20261219T1238_status.png",
+    "statusline": "frames/20261219T1238_statusline.png",
+    "radar": "frames/20261219T1238_radar.png",
+    "class": "frames/20261219T1238_class.png"
+   },
+   "data": "frames/20261219T1238.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 1,
+     "red": [],
+     "yellow": [
+      "cumulus_10nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 12.5,
+     "nearest_echo_nm": 0.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 17,
+      "median_now": 135,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 0.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 167,
+     "field_mill": {
+      "max15": 167,
+      "max15_mill": 16,
+      "now": 164,
+      "now_mill": 17,
+      "median_now": 120,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 4
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 20.5,
+     "nearest_echo_nm": 1.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 17,
+      "median_now": 120,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 6
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.0,
+     "nearest_echo_nm": 3.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 17,
+      "median_now": 145,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 9
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 34.0,
+     "nearest_echo_nm": 2.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 150,
+      "now_mill": 26,
+      "median_now": 120,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 2
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 14
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 34.0,
+     "nearest_echo_nm": 1.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 150,
+      "now_mill": 26,
+      "median_now": 120,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 2
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 18
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 34.0,
+     "nearest_echo_nm": 2.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 150,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 3
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 21
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 2.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 150,
+      "now_mill": 26,
+      "median_now": 132,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 4
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 23
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 36.0,
+     "nearest_echo_nm": 3.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 155,
+      "max15_mill": 31,
+      "now": 140,
+      "now_mill": 31,
+      "median_now": 129,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 12.5,
+     "nearest_echo_nm": 3.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 164,
+     "field_mill": {
+      "max15": 164,
+      "max15_mill": 17,
+      "now": 164,
+      "now_mill": 17,
+      "median_now": 119,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 2
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 17
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 34.0,
+     "nearest_echo_nm": 2.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 150,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 22911,
+    "1": 3563,
+    "2": 13526
+   },
+   "class_counts": {
+    "clear": 32743,
+    "warm": 4976,
+    "cu0": 598,
+    "cu10": 102,
+    "cu20": 86,
+    "core": 6,
+    "att": 0,
+    "det": 0,
+    "elev": 1489
+   },
+   "missing": [],
+   "skew_min": 1.4,
+   "volume": "frames/20261219T1238.vol",
+   "volume_valid": "2026-12-19T12:40:37Z",
+   "volume_note": "33 levels, 2 distinct valid times; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.55,
+   "isotherms_km": {
+    "+5": 2.5,
+    "+0": 3.55,
+    "-5": 4.33,
+    "-10": 5.15,
+    "-15": 6.63,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 12:40Z",
+     "newest_age_min": -2
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     124,
+     115,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     144,
+     135,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     108,
+     107,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     118,
+     118,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     122,
+     115,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     126,
+     119,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     146,
+     137,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     113,
+     102,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     150,
+     149,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     167,
+     120,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     164,
+     164,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     139,
+     130,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     156,
+     145,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     135,
+     109,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     149,
+     148,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     134,
+     126,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     168,
+     150,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     113,
+     98,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     137,
+     129,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     126,
+     116,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     155,
+     140,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     142,
+     132,
+     15,
+     true,
+     "12:38Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:38Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     126,
+     103,
+     15,
+     true,
+     "12:38Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:36Z, cloud-top height 12:36Z, parallax-corrected",
+   "sat_upgraded_cells": 69,
+   "anvil_wind": {
+    "u_kmh": 185.73630368462912,
+    "v_kmh": 31.020005750129705,
+    "unc_kmh": 23.802849197833552,
+    "kt": 101.7,
+    "from_deg": 261,
+    "n": 15,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:31Z, 15 anvil-level vectors: 102 kt from 261 deg, +/-13 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_123313_V06",
+    "vcp": 215,
+    "sweeps": 12,
+    "top_deg": 6.4,
+    "lc39a_top_km": 6.8,
+    "mid": "12:35:23Z",
+    "offset_min": -3.2,
+    "column_mode": "single",
+    "kmlb_columns": 0.287,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1125372,
+     "low_rhohv": 165161,
+     "no_rhohv": 11795,
+     "speckle": 56724
+    },
+    "kmlb_share": {
+     "r0": 0.287,
+     "r5": 0.287,
+     "r10": 0.287,
+     "r15": 0.287,
+     "r20": 0.287,
+     "comp_full": 0.287,
+     "vii": 0.287
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:34:34Z",
+   "stamp": "20261219T1234",
+   "images": {
+    "status": "frames/20261219T1234_status.png",
+    "statusline": "frames/20261219T1234_statusline.png",
+    "radar": "frames/20261219T1234_radar.png",
+    "class": "frames/20261219T1234_class.png"
+   },
+   "data": "frames/20261219T1234.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 8.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 131,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 1,
+     "red": [],
+     "yellow": [
+      "cumulus_10nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 7.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 16,
+      "now": 155,
+      "now_mill": 17,
+      "median_now": 130,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 3
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 28.5,
+     "nearest_echo_nm": 8.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 130,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 5
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 7.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 131,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 3
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 9
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 35.5,
+     "nearest_echo_nm": 6.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 3
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 16
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 35.5,
+     "nearest_echo_nm": 4.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 16,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 3
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 22
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 35.5,
+     "nearest_echo_nm": 3.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 4
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 26
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 35.5,
+     "nearest_echo_nm": 2.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 138,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 5
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 31
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 35.5,
+     "nearest_echo_nm": 2.1,
+     "lightning_10nm": false,
+     "field_mill_vm": 157,
+     "field_mill": {
+      "max15": 157,
+      "max15_mill": 31,
+      "now": 140,
+      "now_mill": 31,
+      "median_now": 129,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [],
+     "class_10nm": null,
+     "max_dbz_10nm": 13.0,
+     "nearest_echo_nm": 8.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 155,
+     "field_mill": {
+      "max15": 155,
+      "max15_mill": 17,
+      "now": 155,
+      "now_mill": 17,
+      "median_now": 115,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu20",
+       "name": "Cumulus topping below \u221220 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 3
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 22
+      }
+     ],
+     "class_10nm": "Cumulus topping below \u221220 \u00b0C",
+     "max_dbz_10nm": 35.5,
+     "nearest_echo_nm": 3.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 157,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 158,
+      "now_mill": 26,
+      "median_now": 129,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 20317,
+    "1": 3548,
+    "2": 16135
+   },
+   "class_counts": {
+    "clear": 32180,
+    "warm": 5416,
+    "cu0": 551,
+    "cu10": 202,
+    "cu20": 75,
+    "core": 0,
+    "att": 0,
+    "det": 128,
+    "elev": 1448
+   },
+   "missing": [],
+   "skew_min": 0.1,
+   "volume": "frames/20261219T1234.vol",
+   "volume_valid": "2026-12-19T12:34:34Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.55,
+   "isotherms_km": {
+    "+5": 2.5,
+    "+0": 3.55,
+    "-5": 4.33,
+    "-10": 5.15,
+    "-15": 6.63,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 13Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 12:35Z",
+     "newest_age_min": -1
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     124,
+     115,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     142,
+     131,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     104,
+     104,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     122,
+     114,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     120,
+     113,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     137,
+     113,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     146,
+     130,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     109,
+     109,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     146,
+     131,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     168,
+     130,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     155,
+     155,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     138,
+     138,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     175,
+     133,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     135,
+     110,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     153,
+     144,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     134,
+     123,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     168,
+     158,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     113,
+     101,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     129,
+     129,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     126,
+     116,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     157,
+     140,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     142,
+     138,
+     15,
+     true,
+     "12:34Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:34Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     131,
+     87,
+     15,
+     true,
+     "12:34Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:31Z, cloud-top height 12:31Z, parallax-corrected",
+   "sat_upgraded_cells": 56,
+   "anvil_wind": {
+    "u_kmh": 189.77939771069603,
+    "v_kmh": 32.57217947365315,
+    "unc_kmh": 24.194500371186685,
+    "kt": 104.0,
+    "from_deg": 260,
+    "n": 28,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:16Z, 28 anvil-level vectors: 104 kt from 260 deg, +/-13 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_122828_V06",
+    "vcp": 215,
+    "sweeps": 13,
+    "top_deg": 8.0,
+    "lc39a_top_km": 8.4,
+    "mid": "12:30:46Z",
+    "offset_min": -3.8,
+    "column_mode": "single",
+    "kmlb_columns": 0.43,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1185733,
+     "low_rhohv": 170772,
+     "no_rhohv": 10995,
+     "speckle": 56997
+    },
+    "kmlb_share": {
+     "r0": 0.43,
+     "r5": 0.43,
+     "r10": 0.43,
+     "r15": 0.43,
+     "r20": 0.43,
+     "comp_full": 0.43,
+     "vii": 0.43
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:28:35Z",
+   "stamp": "20261219T1228",
+   "images": {
+    "status": "frames/20261219T1228_status.png",
+    "statusline": "frames/20261219T1228_statusline.png",
+    "radar": "frames/20261219T1228_radar.png",
+    "class": "frames/20261219T1228_class.png"
+   },
+   "data": "frames/20261219T1228.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 2
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 3.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 137,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 1,
+     "red": [],
+     "yellow": [
+      "cumulus_10nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 1
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.0,
+     "nearest_echo_nm": 3.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 171,
+     "field_mill": {
+      "max15": 171,
+      "max15_mill": 17,
+      "now": 147,
+      "now_mill": 16,
+      "median_now": 124,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 6
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 3.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 137,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 10
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 4.2,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 141,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 16
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 4.9,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 24
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 3.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 16,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 31
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 2.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_through"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 35
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 1.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 168,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 134,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_through"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 4
+      },
+      {
+       "key": "elev",
+       "name": "Layered cloud, not convective",
+       "pct": 1
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 39
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 0.5,
+     "lightning_10nm": false,
+     "field_mill_vm": 157,
+     "field_mill": {
+      "max15": 157,
+      "max15_mill": 31,
+      "now": 142,
+      "now_mill": 32,
+      "median_now": 126,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 1
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.0,
+     "nearest_echo_nm": 3.7,
+     "lightning_10nm": false,
+     "field_mill_vm": 171,
+     "field_mill": {
+      "max15": 171,
+      "max15_mill": 17,
+      "now": 146,
+      "now_mill": 10,
+      "median_now": 119,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_through"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 32
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 35.0,
+     "nearest_echo_nm": 2.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 157,
+     "field_mill": {
+      "max15": 168,
+      "max15_mill": 26,
+      "now": 164,
+      "now_mill": 26,
+      "median_now": 126,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 21058,
+    "1": 3140,
+    "2": 15802
+   },
+   "class_counts": {
+    "clear": 31047,
+    "warm": 5517,
+    "cu0": 182,
+    "cu10": 173,
+    "cu20": 115,
+    "core": 0,
+    "att": 0,
+    "det": 326,
+    "elev": 2640
+   },
+   "missing": [],
+   "skew_min": 2.0,
+   "volume": "frames/20261219T1228.vol",
+   "volume_valid": "2026-12-19T12:30:37Z",
+   "volume_note": "33 levels, 2 distinct valid times; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.53,
+   "isotherms_km": {
+    "+5": 2.56,
+    "+0": 3.53,
+    "-5": 4.34,
+    "-10": 5.12,
+    "-15": 6.45,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 12Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 12:30Z",
+     "newest_age_min": -2
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     118,
+     113,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     160,
+     124,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     110,
+     98,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     143,
+     102,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     120,
+     119,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     163,
+     113,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     149,
+     146,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     104,
+     88,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     166,
+     137,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     168,
+     147,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     171,
+     141,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     121,
+     121,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     175,
+     142,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     135,
+     125,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     156,
+     138,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     149,
+     121,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     168,
+     164,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     116,
+     113,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     120,
+     114,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     126,
+     126,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     157,
+     134,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     157,
+     142,
+     15,
+     true,
+     "12:28Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:28Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     131,
+     119,
+     15,
+     true,
+     "12:28Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:26Z, cloud-top height 12:26Z, parallax-corrected",
+   "sat_upgraded_cells": 47,
+   "anvil_wind": {
+    "u_kmh": 189.77939771069603,
+    "v_kmh": 32.57217947365315,
+    "unc_kmh": 24.194500371186685,
+    "kt": 104.0,
+    "from_deg": 260,
+    "n": 28,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:16Z, 28 anvil-level vectors: 104 kt from 260 deg, +/-13 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_122343_V06",
+    "vcp": 215,
+    "sweeps": 13,
+    "top_deg": 8.0,
+    "lc39a_top_km": 8.4,
+    "mid": "12:26:01Z",
+    "offset_min": -2.6,
+    "column_mode": "single",
+    "kmlb_columns": 0.43,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1205989,
+     "low_rhohv": 167157,
+     "no_rhohv": 10377,
+     "speckle": 53909
+    },
+    "kmlb_share": {
+     "r0": 0.43,
+     "r5": 0.43,
+     "r10": 0.43,
+     "r15": 0.43,
+     "r20": 0.43,
+     "comp_full": 0.43,
+     "vii": 0.43
+    }
+   }
+  },
+  {
+   "valid": "2026-12-19T12:24:35Z",
+   "stamp": "20261219T1224",
+   "images": {
+    "status": "frames/20261219T1224_status.png",
+    "statusline": "frames/20261219T1224_statusline.png",
+    "radar": "frames/20261219T1224_radar.png",
+    "class": "frames/20261219T1224_class.png"
+   },
+   "data": "frames/20261219T1224.bin",
+   "pads": {
+    "LC-39A": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 8
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 29.5,
+     "nearest_echo_nm": 5.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 17,
+      "now": 161,
+      "now_mill": 16,
+      "median_now": 137,
+      "n": 10
+     }
+    },
+    "LC-39B": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 4
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 13.5,
+     "nearest_echo_nm": 4.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 17,
+      "now": 161,
+      "now_mill": 16,
+      "median_now": 130,
+      "n": 10
+     }
+    },
+    "SLC-41": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 3
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 12
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 6.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 17,
+      "now": 161,
+      "now_mill": 16,
+      "median_now": 137,
+      "n": 10
+     }
+    },
+    "SLC-40": {
+     "status": 2,
+     "red": [
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_5nm"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 4
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 16
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 5.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 17,
+      "now": 161,
+      "now_mill": 16,
+      "median_now": 142,
+      "n": 8
+     }
+    },
+    "SLC-37B": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 5
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 21
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 4.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 175,
+     "field_mill": {
+      "max15": 175,
+      "max15_mill": 20,
+      "now": 161,
+      "now_mill": 16,
+      "median_now": 125,
+      "n": 8
+     }
+    },
+    "SLC-20": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 7
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 27
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 2.4,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 161,
+      "now_mill": 16,
+      "median_now": 125,
+      "n": 7
+     }
+    },
+    "LZ-1": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_through"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 8
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 32
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 1.6,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 154,
+      "now_mill": 26,
+      "median_now": 125,
+      "n": 7
+     }
+    },
+    "SLC-36": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_through"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 8
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 36
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 0.8,
+     "lightning_10nm": false,
+     "field_mill_vm": 169,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 154,
+      "now_mill": 26,
+      "median_now": 131,
+      "n": 6
+     }
+    },
+    "SLC-46": {
+     "status": 2,
+     "red": [
+      "cumulus_through",
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [],
+     "class_here": "Shallow shower, below freezing",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 10
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 2
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 40
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 0.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 157,
+     "field_mill": {
+      "max15": 157,
+      "max15_mill": 31,
+      "now": 152,
+      "now_mill": 31,
+      "median_now": 120,
+      "n": 5
+     }
+    },
+    "KTTS": {
+     "status": 0,
+     "red": [],
+     "yellow": [],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 4
+      }
+     ],
+     "class_10nm": "Shallow shower, below freezing",
+     "max_dbz_10nm": 14.5,
+     "nearest_echo_nm": 6.0,
+     "lightning_10nm": false,
+     "field_mill_vm": 181,
+     "field_mill": {
+      "max15": 181,
+      "max15_mill": 17,
+      "now": 142,
+      "now_mill": 12,
+      "median_now": 120,
+      "n": 11
+     }
+    },
+    "KXMR": {
+     "status": 2,
+     "red": [
+      "cumulus_5nm",
+      "cumulus_10nm"
+     ],
+     "yellow": [
+      "cumulus_through"
+     ],
+     "class_here": "No echo",
+     "classes_10nm": [
+      {
+       "key": "cu10",
+       "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+       "pct": 10
+      },
+      {
+       "key": "cu0",
+       "name": "Cumulus topping 0 to \u221210 \u00b0C",
+       "pct": 1
+      },
+      {
+       "key": "warm",
+       "name": "Shallow shower, below freezing",
+       "pct": 31
+      }
+     ],
+     "class_10nm": "Cumulus topping \u221210 to \u221220 \u00b0C",
+     "max_dbz_10nm": 34.5,
+     "nearest_echo_nm": 1.3,
+     "lightning_10nm": false,
+     "field_mill_vm": 157,
+     "field_mill": {
+      "max15": 169,
+      "max15_mill": 26,
+      "now": 154,
+      "now_mill": 26,
+      "median_now": 125,
+      "n": 7
+     }
+    }
+   },
+   "counts": {
+    "-1": 0,
+    "0": 20078,
+    "1": 3006,
+    "2": 16916
+   },
+   "class_counts": {
+    "clear": 29778,
+    "warm": 5952,
+    "cu0": 277,
+    "cu10": 347,
+    "cu20": 103,
+    "core": 1,
+    "att": 0,
+    "det": 670,
+    "elev": 2872
+   },
+   "missing": [],
+   "skew_min": 0.4,
+   "volume": "frames/20261219T1224.vol",
+   "volume_valid": "2026-12-19T12:24:35Z",
+   "volume_note": "33 levels; KMLB merged below its top beam; Steiner at 2.5 km",
+   "freezing_km": 3.53,
+   "isotherms_km": {
+    "+5": 2.56,
+    "+0": 3.53,
+    "-5": 4.34,
+    "-10": 5.12,
+    "-15": 6.45,
+    "-20": 7.44
+   },
+   "iso_source": "HRRR 10Z run, profile valid 12Z (PSU BUFKIT, XMR)",
+   "lightning_source": "MERLIN CG + MERLIN CC + GLM + NLDN CG",
+   "glm_flashes_30min": 0,
+   "merlin_cg_30min": 0,
+   "merlin_cc_30min": 0,
+   "sources": {
+    "merlin_cg": "full",
+    "merlin_cc": "full",
+    "glm": true,
+    "nldn": true,
+    "field_mills": {
+     "coverage": "full",
+     "mode": "range",
+     "reporting": 23,
+     "listed": 33,
+     "newest": "19 Dec 12:25Z",
+     "newest_age_min": -1
+    }
+   },
+   "field_mills": [
+    [
+     1,
+     28.70363,
+     -80.66856,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     2,
+     28.68754,
+     -80.71951,
+     123,
+     105,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     4,
+     28.66433,
+     -80.63912,
+     172,
+     130,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     5,
+     28.65818,
+     -80.69935,
+     110,
+     94,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     6,
+     28.64397,
+     -80.66638,
+     143,
+     100,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     7,
+     28.64237,
+     -80.74761,
+     120,
+     120,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     8,
+     28.63887,
+     -80.62253,
+     170,
+     125,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     9,
+     28.62141,
+     -80.60797,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     10,
+     28.62412,
+     -80.70151,
+     151,
+     134,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     11,
+     28.60576,
+     -80.67387,
+     104,
+     83,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     12,
+     28.60226,
+     -80.64093,
+     166,
+     142,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     13,
+     28.60205,
+     -80.58942,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     14,
+     28.57852,
+     -80.60858,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     15,
+     28.57675,
+     -80.6431,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     16,
+     28.57529,
+     -80.5731,
+     168,
+     161,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     17,
+     28.56204,
+     -80.67002,
+     181,
+     137,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     18,
+     28.55517,
+     -80.70211,
+     127,
+     110,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     19,
+     28.54948,
+     -80.62038,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     20,
+     28.5417,
+     -80.64443,
+     175,
+     156,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     21,
+     28.52575,
+     -80.62209,
+     133,
+     125,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     22,
+     28.50692,
+     -80.69359,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     24,
+     28.47676,
+     -80.67485,
+     168,
+     145,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     25,
+     28.42473,
+     -80.66379,
+     149,
+     127,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     26,
+     28.54937,
+     -80.56698,
+     169,
+     154,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     27,
+     28.50308,
+     -80.55812,
+     116,
+     86,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     28,
+     28.46023,
+     -80.52722,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     29,
+     28.46256,
+     -80.58355,
+     120,
+     120,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     30,
+     28.47511,
+     -80.55841,
+     125,
+     113,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     31,
+     28.42033,
+     -80.59115,
+     157,
+     152,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     32,
+     28.43688,
+     -80.58,
+     157,
+     131,
+     15,
+     true,
+     "12:24Z"
+    ],
+    [
+     33,
+     28.41532,
+     -80.60582,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     34,
+     28.44982,
+     -80.56349,
+     0,
+     0,
+     15,
+     false,
+     "12:24Z"
+    ],
+    [
+     35,
+     28.60148,
+     -80.59033,
+     135,
+     121,
+     15,
+     true,
+     "12:24Z"
+    ]
+   ],
+   "sat_source": "GOES-19 band 13 12:21Z, cloud-top height 12:21Z, parallax-corrected",
+   "sat_upgraded_cells": 17,
+   "anvil_wind": {
+    "u_kmh": 189.77939771069603,
+    "v_kmh": 32.57217947365315,
+    "unc_kmh": 24.194500371186685,
+    "kt": 104.0,
+    "from_deg": 260,
+    "n": 28,
+    "band": "C14",
+    "label": "GOES-19 band 14 winds 12:16Z, 28 anvil-level vectors: 104 kt from 260 deg, +/-13 kt"
+   },
+   "kmlb": {
+    "mode": "partial",
+    "volume": "KMLB20261219_121823_V06",
+    "vcp": 215,
+    "sweeps": 15,
+    "top_deg": 12.0,
+    "lc39a_top_km": 12.4,
+    "mid": "12:20:58Z",
+    "offset_min": -3.6,
+    "column_mode": "single",
+    "kmlb_columns": 0.693,
+    "qc": "below 3 km: RHOHV < 0.8 under 35 dBZ, or no RHOHV under 20 dBZ; everywhere: patches < 20 gates under 20 dBZ",
+    "qc_removed": {
+     "echo": 1284064,
+     "low_rhohv": 159299,
+     "no_rhohv": 9626,
+     "speckle": 55057
+    },
+    "kmlb_share": {
+     "r0": 0.693,
+     "r5": 0.693,
+     "r10": 0.693,
+     "r15": 0.693,
+     "r20": 0.693,
+     "comp_full": 0.693,
+     "vii": 0.693
+    }
+   }
+  }
+ ],
+ "rule_keys": [
+  "lightning",
+  "cumulus_through",
+  "cumulus_5nm",
+  "cumulus_10nm",
+  "attached_anvil",
+  "detached_anvil",
+  "field_mill",
+  "thick_layer"
+ ],
+ "rules": {
+  "lightning": "Lightning within 10 nmi (4.1.1) - MERLIN, GLM or NLDN CG",
+  "cumulus_through": "Flight through cumulus topping at or colder than +5 \u00b0C (4.1.3.1)",
+  "cumulus_5nm": "Cumulus topping colder than \u221210 \u00b0C within 5 nmi (4.1.3.2)",
+  "cumulus_10nm": "Cumulus topping colder than \u221220 \u00b0C within 10 nmi (4.1.3.3)",
+  "attached_anvil": "Attached anvil within 3 nmi (4.1.4)",
+  "detached_anvil": "Detached anvil within 3 nmi (4.1.5)",
+  "field_mill": "Surface electric field of 1,000 V/m or more within 5 nmi (4.1.2)",
+  "thick_layer": "Thick cloud layer spanning 0 to \u221210 \u00b0C (4.1.8)"
+ },
+ "rule_how": {
+  "lightning": "Any lightning within 10 nmi in the last 30 minutes: a MERLIN cloud-to-ground or cloud-to-cloud event, a GOES-19 GLM flash (total lightning) or an NLDN cloud-to-ground strike. Any one source counts.",
+  "cumulus_through": "The point itself is in cumulus (not anvil) echo reaching an isotherm level, or whose strongest return sits above the +5 \u00b0C height.",
+  "cumulus_5nm": "Cumulus or cumulonimbus echo of 0 dBZ or more at the \u221210 \u00b0C level within 5 nmi. Anvil echo never counts, however cold it reaches.",
+  "cumulus_10nm": "Cumulus or cumulonimbus echo of 0 dBZ or more at the \u221220 \u00b0C level within 10 nmi. Anvil echo never counts.",
+  "attached_anvil": "An attached anvil cell within 3 nmi, unless the exception holds: no echo at the 0 \u00b0C level beneath any anvil within 5 nmi, and the largest reflectivity within 1 nmi below 7.5 dBZ. Also violated by an attached anvil within 10 nmi while lightning is within 10 nmi.",
+  "detached_anvil": "A detached anvil cell within 3 nmi, with the same exception.",
+  "field_mill": "A field mill within 5 nmi of the point measured |E| of 1,000 V/m or more in any one-minute reading over the 15 minutes before the frame. Points more than 5 nmi from every reporting mill are not evaluated, not clear. A mill reading exactly 0 for the whole window counts as not reporting. The rule's exceptions are not applied, the conservative side.",
+  "thick_layer": "The point has echo at both ends of a 10-degree span inside the 0 to \u221220 \u00b0C band (0 and \u221210, \u22125 and \u221215, or \u221210 and \u221220 \u00b0C): a layer at least ~5,000 ft deep. Not applied to anvil or to cumulus - convective echo and cores are excluded; echo whose type is unknown is still tested. Exception: MRR below 7.5 dBZ within 1 nmi."
+ },
+ "watch_how": "Watch means no rule is broken, but one would be if its standoff were 2 nmi longer, or there is lightning within 20 nmi.",
+ "not_evaluated": [
+  "Disturbed weather (4.1.7) - applied to synoptic disturbances such as fronts, which radar alone cannot identify",
+  "The exceptions to the surface electric field rule (4.1.2), and the rule itself more than 5 nmi from every reporting field mill",
+  "Debris clouds (4.1.6), which need an observed detachment time",
+  "Smoke plumes (4.1.9)",
+  "Triboelectrification (4.1.10)",
+  "The 3-hour lightning clocks on the anvil rules - only ~95 minutes of lightning is kept"
+ ],
+ "rules_off": [],
+ "classes": [
+  {
+   "id": 0,
+   "key": "clear",
+   "name": "No echo",
+   "color": "#00000000",
+   "how": "Composite reflectivity below 0 dBZ. No rule applies here."
+  },
+  {
+   "id": 1,
+   "key": "warm",
+   "name": "Shallow shower, below freezing",
+   "color": "#94A3B8",
+   "how": "Echo of 0 dBZ or more that shows up at none of the isotherm levels: the column's strongest echo sits below the measured 0 \u00b0C height. Can still trip flight-through cumulus if it reaches the +5 \u00b0C level, taken from the XMR model sounding."
+  },
+  {
+   "id": 2,
+   "key": "cu0",
+   "name": "Cumulus topping 0 to \u221210 \u00b0C",
+   "color": "#22D3EE",
+   "how": "Echo of 0 dBZ or more at the 0 \u00b0C level, but none at \u221210 \u00b0C, so the top lies somewhere between 0 and \u221210 \u00b0C."
+  },
+  {
+   "id": 3,
+   "key": "cu10",
+   "name": "Cumulus topping \u221210 to \u221220 \u00b0C",
+   "color": "#3B82F6",
+   "how": "Echo at the \u221210 \u00b0C level, but none at \u221220 \u00b0C, so the top lies between \u221210 and \u221220 \u00b0C. Drives the 5 nmi cumulus standoff."
+  },
+  {
+   "id": 4,
+   "key": "cu20",
+   "name": "Cumulus topping below \u221220 \u00b0C",
+   "color": "#A78BFA",
+   "how": "Echo of 0 dBZ or more at the \u221220 \u00b0C level, so the top is colder than \u221220 \u00b0C. Drives the 10 nmi cumulus standoff."
+  },
+  {
+   "id": 5,
+   "key": "core",
+   "name": "Convective core",
+   "color": "#FF4FD8",
+   "how": "Composite reflectivity of 40 dBZ or more, or any vertically integrated ice. VII only registers in strong cells, so it confirms a core rather than finding anvil. Takes precedence over every other class."
+  },
+  {
+   "id": 6,
+   "key": "att",
+   "name": "Attached anvil",
+   "color": "#FB923C",
+   "how": "Echo weaker than 40 dBZ that reaches the \u221220 \u00b0C level, or sits only aloft (its strongest echo above the \u221220 \u00b0C height, or in the upper layer composite), and is joined to a convective core by unbroken echo."
+  },
+  {
+   "id": 7,
+   "key": "det",
+   "name": "Detached anvil",
+   "color": "#F5F5F4",
+   "how": "An anvil that came from a convective core and has separated from it, lying where an attached anvil was in the last hour (allowing ~32 kt of drift) with no unbroken path back to a core now. Either floating - no echo at 0 \u00b0C beneath it - or still raining out as stratiform echo: anvil until it rains out. Unconnected convective echo rooted through 0 \u00b0C is a new tower and stays cumulus."
+  },
+  {
+   "id": 8,
+   "key": "elev",
+   "name": "Layered cloud, not convective",
+   "color": "#C9A66B",
+   "how": "Echo the convective/stratiform separation (Steiner et al. 1995, run on the 3-D volume's ~3 km level) calls stratiform and that is not anvil, or floating echo with no convective origin in the last hour. Layered cloud, not cumulus: scored by the thick-cloud-layer rule when it spans about 4,500 ft of the 0 to \u221220 \u00b0C band, never by the cumulus or anvil standoffs."
+  }
+ ],
+ "class_note": "Classes come from how high the echo reaches through the isotherm levels, checked in this order: core, attached anvil, detached anvil, then cumulus by depth, then shallow shower. Once an anvil, always an anvil: anvil echo is scored only by the anvil rules and never trips a cumulus standoff. The convective core is the cumulonimbus tower and does count as cumulus, so a point near a core can still be within a cumulus standoff because of the core. Radar cannot reliably tell convective from layered cloud, so a broad rain shield reaching \u221220 \u00b0C is classed with cumulus topping below \u221220 \u00b0C.",
+ "top_levels": [
+  "No echo",
+  "Below the 0 \u00b0C level: no echo at any isotherm",
+  "Between 0 and \u22125 \u00b0C: echo at 0 \u00b0C, none at \u22125 \u00b0C",
+  "Between \u22125 and \u221210 \u00b0C: echo at \u22125 \u00b0C, none at \u221210 \u00b0C",
+  "Between \u221210 and \u221215 \u00b0C: echo at \u221210 \u00b0C, none at \u221215 \u00b0C",
+  "Between \u221215 and \u221220 \u00b0C: echo at \u221215 \u00b0C, none at \u221220 \u00b0C",
+  "Colder than \u221220 \u00b0C: echo at the \u221220 \u00b0C level",
+  "Only above the \u221220 \u00b0C level: elevated echo"
+ ],
+ "levels_km": [
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5,
+  1.75,
+  2.0,
+  2.25,
+  2.5,
+  2.75,
+  3.0,
+  3.5,
+  4.0,
+  4.5,
+  5.0,
+  5.5,
+  6.0,
+  6.5,
+  7.0,
+  7.5,
+  8.0,
+  8.5,
+  9.0,
+  10.0,
+  11.0,
+  12.0,
+  13.0,
+  14.0,
+  15.0,
+  16.0,
+  17.0,
+  18.0,
+  19.0
+ ],
+ "status": {
+  "-1": {
+   "name": "No coverage",
+   "color": "#6B7785"
+  },
+  "0": {
+   "name": "Clear",
+   "color": "#3FB97A"
+  },
+  "1": {
+   "name": "Watch",
+   "color": "#F2C14E"
+  },
+  "2": {
+   "name": "Violating",
+   "color": "#E5484D"
+  }
+ },
+ "refl": {
+  "levels": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   55,
+   60,
+   65,
+   70,
+   95
+  ],
+  "colors": [
+   "#04E9E7",
+   "#019FF4",
+   "#0300F4",
+   "#02FD02",
+   "#01C501",
+   "#008E00",
+   "#FDF802",
+   "#E5BC00",
+   "#FD9500",
+   "#FD0000",
+   "#D40000",
+   "#BC0000",
+   "#F800FD",
+   "#9854C6",
+   "#FDFDFD"
+  ]
+ },
+ "thresholds": {
+  "lightning_nm": 10.0,
+  "lightning_watch_nm": 20.0,
+  "cumulus_5nm": 5.0,
+  "cumulus_10nm": 10.0,
+  "plus5_c": 5.0,
+  "attached_3nm": 3.0,
+  "attached_lightning_nm": 10.0,
+  "detached_3nm": 3.0,
+  "excep_nm": 5.0,
+  "mrr_dbz": 7.5,
+  "mrr_search_nm": 4.0,
+  "mrr_eval_nm": 1.0,
+  "thick_mrr_dbz": 7.5,
+  "disturbed_nm": 5.0,
+  "disturbed_dbz": 30.0,
+  "core_dbz": 40.0,
+  "yellow_margin_nm": 2.0,
+  "field_mill_nm": 5.0,
+  "field_mill_vm": 1000.0,
+  "field_mill_window_min": 15.0
+ },
+ "standard": "NASA-STD-4010 (2017-06-27)",
+ "local_notes": [
+  "MERLIN CG: 1 call(s); 0 events cached, covered 2026-12-19T11:46:07 to 2026-12-19T13:21:07",
+  "MERLIN CC: 1 call(s); 0 events cached, covered 2026-12-19T11:46:07 to 2026-12-19T13:21:07",
+  "LPLWS (range): 264 reading(s) fetched; 2607 cached from 33 mills, covered 2026-12-19T12:01:07 to 2026-12-19T13:20:00; newest reading 2026-12-19 13:20Z, 1 min old"
+ ],
+ "field_mill_colors": [
+  [
+   500.0,
+   "#3FB97A"
+  ],
+  [
+   1000.0,
+   "#F2C14E"
+  ],
+  [
+   null,
+   "#E5484D"
+  ]
+ ]
+}
